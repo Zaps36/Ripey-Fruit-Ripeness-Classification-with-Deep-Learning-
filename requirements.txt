@@ -1,0 +1,9 @@
+flask
+flask-cors
+flask-bcrypt
+flask-jwt-extended
+tensorflow
+numpy
+Pillow
+psycopg2-binary
+python-dotenv
